@@ -1,0 +1,24 @@
+{
+  "name": "escrow-backend",
+  "version": "1.0.0",
+  "description": "Secure escrow/transfer backend server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "set NODE_ENV=development&& nodemon server.js",
+    "prod": "set NODE_ENV=production&& node server.js"
+  },
+  "dependencies": {
+    "argon2": "^0.44.0",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.0.0",
+    "flutterwave-node-v3": "^1.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "node-fetch": "^2.7.0",
+    "pg": "^8.20.0",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
